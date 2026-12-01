@@ -70,7 +70,7 @@ The screenshot below was taken while the Python script was running against PX4 S
 on the left shows the script's telemetry output; QGroundControl on the right shows the uploaded
 route and the vehicle.
 
-![QGroundControl showing the uploaded waypoint route and the drone returning to launch, next to the script's terminal output](images/qgc_mission_route.png)
+![QGroundControl showing the uploaded waypoint route and the drone returning to launch, next to the script's terminal output](qgc_mission_route.png)
 
 What to notice:
 
